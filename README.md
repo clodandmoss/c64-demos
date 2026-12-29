@@ -15,6 +15,7 @@ All demos are for PAL machines. Many play on three SIDs at `$D400`, `$D420` and 
 | [Address Space](address-space/) | Flight through the live memory of the running C64, every byte is a tower | [video](https://youtu.be/IcciwZlJiJI) |
 | [No Two Alike](no-two-alike/) | Christmas card: snow crystals grow by a carol and sing back | [video](https://youtu.be/pwr5UkwnJ4Q) |
 | [Night Shift](nightshift/) | One canal, one night, every lit window is a voice | [video](https://youtu.be/i_L-o3J9wrg) |
+| [Mockingbird](mockingbird/) | A bird sings what it heard in the room, without samples | [video](https://youtu.be/yjeKbofDP24) |
 
 ## Build
 
