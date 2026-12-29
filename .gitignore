@@ -1,0 +1,7 @@
+build/
+*.wav
+*.flac
+*.mkv
+*.log
+*.lst
+__pycache__/
