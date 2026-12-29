@@ -1,0 +1,27 @@
+; Zero page of the choir ($60-$90), included by main.asm and t1.asm.
+evp     = $60                           ; pointer into the event list
+evd     = $62                           ; frames until the next event
+syl     = $63                           ; syllable number (the stage watches it)
+singing = $64                           ; 1 while the song runs
+ph      = $65                           ; current sound
+tmp     = $66
+tmp2    = $67
+nn      = $68                           ; note index of the 4 singers
+frl     = $6c                           ; their SID frequency, low
+frh     = $70                           ; high
+fl      = $74                           ; the same with vibrato
+fh      = $78
+tf1     = $7c                           ; target cutoffs (formants 1-3)
+tf2     = $7d
+tf3     = $7e
+ta1     = $7f                           ; target volumes
+ta2     = $80
+ta3     = $81
+cf1     = $82                   ; six values that slide  ; current cutoffs and volumes (6 bytes)
+noi     = $88                           ; hiss level
+mouth   = $89                           ; mouth shape 0-4
+p1      = $8a                           ; pointers into the FM multiple tables
+p2      = $8c
+vib     = $8e                           ; vibrato counter
+ol1     = $8f                           ; last FM volumes written
+ol2     = $90

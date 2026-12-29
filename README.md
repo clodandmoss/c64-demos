@@ -16,6 +16,7 @@ All demos are for PAL machines. Many play on three SIDs at `$D400`, `$D420` and 
 | [No Two Alike](no-two-alike/) | Christmas card: snow crystals grow by a carol and sing back | [video](https://youtu.be/pwr5UkwnJ4Q) |
 | [Night Shift](nightshift/) | One canal, one night, every lit window is a voice | [video](https://youtu.be/i_L-o3J9wrg) |
 | [Mockingbird](mockingbird/) | A bird sings what it heard in the room, without samples | [video](https://youtu.be/yjeKbofDP24) |
+| [Curtain Call](curtain-call/) | A choir of four sings words with the SID filters, without samples | [video](https://youtu.be/gl3CnyFtAqo) |
 
 ## Build
 
@@ -26,4 +27,5 @@ All demos are for PAL machines. Many play on three SIDs at `$D400`, `$D420` and 
 
 ## License
 
-MIT, see [LICENSE](LICENSE), which also lists the exceptions.
+MIT, see [LICENSE](LICENSE). Not covered by it:
+- `mockingbird/mock.prg` and `mockingbird/src/learned.npz`: the sounds in them were learned from recordings by others, under GPL-2 or later, CC BY-SA 3.0 and CC BY 3.0. The [Mockingbird README](mockingbird/README.md) names recordings, authors and licenses.
