@@ -23,3 +23,7 @@ All demos are for PAL machines. Many play on three SIDs at `$D400`, `$D420` and 
 - packer: exomizer 3, from `PATH` or set in `EXOMIZER`
 - `CHARROM`: C64 character ROM file, `DOS1541`: 1541 ROM file, where a script asks for them
 - `sidplayer` in test scripts is a command-line SID player used while making the demos, `U64TOOLS` a folder with recording tools: neither is in this repo and no program needs them
+
+## License
+
+MIT, see [LICENSE](LICENSE), which also lists the exceptions.
