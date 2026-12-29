@@ -1,0 +1,48 @@
+0.4|there are 65536 rooms in this machine.
+2|i live in some of them.
+3.8|every tower is one byte.|as high as its value.
+6|nothing here is a drawing.|this is my memory, right now.
+8.8|$0000  zero page|here i think.
+12|see them move? that is me, moving.
+16|even this sentence comes past here,|one letter at a time.
+19|$0100  the stack
+20.8|here i remember where i was.|it is not much. it is enough.
+24|$0400  the screen
+26|these towers are the picture|you are looking at.
+29|so the picture is in the picture.
+32|there are two. i draw in the one|that you can not see.
+36|
+38|hold on.
+40|$1000  code
+42|this street draws this street.
+45|i can read every byte of myself.|can you?
+49|one megahertz. no multiply,|no divide.
+53|just a lot of small steps, very fast.
+56|$4000  the tables
+58|a parabola. it multiplies for me.
+61|a logarithm. without it|there is no distance.
+64|a sine. without it|i could never look back.
+68|i did not invent them.|somebody gave them to me.
+72|$6000  the song
+74|here are the orders for the sound chips,|fifty times a second.
+78|look at them and listen.
+80|
+84|a melody is a street with|the right houses.
+88|$a600  nothing
+90|ten thousand bytes|nobody needed.
+93|
+94|so i made something.
+97|it is a wave. it has no use.
+100|it is my favourite place.
+103|
+104|$d000  the chips|this is not memory.
+106|the picture chip. it stands here|sixteen times, all the same one.
+109|$d400  the sound chips.|they only listen. they never answer.
+112|$e000  here the street ends.
+114|you will need this memory back.
+116.8|the wave can go.
+118.8|the way i came can go.
+120.8|what has been sung can go.
+123|the sine. the logarithm.
+125|thank you for the rooms.
+126.8|
