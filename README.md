@@ -17,6 +17,7 @@ All demos are for PAL machines. Many play on three SIDs at `$D400`, `$D420` and 
 | [Night Shift](nightshift/) | One canal, one night, every lit window is a voice | [video](https://youtu.be/i_L-o3J9wrg) |
 | [Mockingbird](mockingbird/) | A bird sings what it heard in the room, without samples | [video](https://youtu.be/yjeKbofDP24) |
 | [Curtain Call](curtain-call/) | A choir of four sings words with the SID filters, without samples | [video](https://youtu.be/gl3CnyFtAqo) |
+| [Plain Bob](plain-bob/) | All 120 orders of five bells, ending in Auld Lang Syne | [video](https://youtu.be/bjG_HVyIbSo) |
 
 ## Build
 
