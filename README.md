@@ -19,6 +19,7 @@ All demos are for PAL machines. Many play on three SIDs at `$D400`, `$D420` and 
 | [Curtain Call](curtain-call/) | A choir of four sings words with the SID filters, without samples | [video](https://youtu.be/gl3CnyFtAqo) |
 | [Plain Bob](plain-bob/) | All 120 orders of five bells, ending in Auld Lang Syne | [video](https://youtu.be/bjG_HVyIbSo) |
 | [First Light](first-light/) | A sun rises while eight voices climb an endless scale | [video](https://youtu.be/BSRdm00iVKk) |
+| [Stowaways](stowaways/) | Clod and Moss, two small programs, live on an island in the C64 | [video](https://youtu.be/QK8XfJFqpkg) |
 
 ## Build
 
